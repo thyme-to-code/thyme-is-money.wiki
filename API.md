@@ -1,8 +1,8 @@
 # Clients
 ```
-GET /api/v1/clients?active=[yes|no]
+GET /api/v1/clients?filter=[active|inactive]
 ```
-Returns an Array of client objects. Defaults to `active=yes`
+Returns an Array of client objects. No filter will return all clients
 
 ```
 GET /api/v1/clients/[id]
